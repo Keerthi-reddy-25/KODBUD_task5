@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Folio — A Modern Blog</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-dot"></span>Folio
+      </a>
+      <nav class="nav-links">
+        <a href="#">Home</a>
+        <a href="#">Articles</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <i class="fa-solid fa-moon" id="themeIcon"></i>
+        </button>
+        <a href="#" class="btn-subscribe">Subscribe</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#">Home</a>
+      <a href="#">Articles</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-noise"></div>
+      <div class="hero-inner">
+        <p class="hero-eyebrow"><span class="dot-pulse"></span> Fresh from the desk</p>
+        <h1 class="hero-title">Ideas worth<br /><em>reading.</em></h1>
+        <p class="hero-sub">A curated space for design, technology, and the art of slow thinking.</p>
+        <div class="hero-scroll">
+          <i class="fa-solid fa-arrow-down"></i>
+        </div>
+      </div>
+      <div class="hero-tape">DESIGN &nbsp;·&nbsp; CULTURE &nbsp;·&nbsp; TECHNOLOGY &nbsp;·&nbsp; CRAFT &nbsp;·&nbsp; INSIGHTS &nbsp;·&nbsp; DESIGN &nbsp;·&nbsp; CULTURE &nbsp;·&nbsp; TECHNOLOGY &nbsp;·&nbsp; CRAFT &nbsp;·&nbsp;</div>
+    </section>
+
+    <!-- FEATURED POST -->
+    <section class="featured-section">
+      <div class="container">
+        <div class="section-label"><span>Featured</span></div>
+        <article class="featured-card" tabindex="0">
+          <div class="featured-image">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80&auto=format&fit=crop" alt="Minimalist white workspace with design tools" class="post-img" />
+            <div class="featured-badge">Editor's Pick</div>
+          </div>
+          <div class="featured-body">
+            <div class="post-meta">
+              <span class="category-tag tag-design">Design</span>
+              <span class="meta-dot">·</span>
+              <span class="read-time"><i class="fa-regular fa-clock"></i> 8 min read</span>
+            </div>
+            <h2 class="featured-title">The Quiet Revolution of White Space: Why Less Has Never Meant More</h2>
+            <p class="featured-excerpt">In a world saturated with visual noise, the most powerful design decision you can make is to hold back. Discover why the world's most iconic brands weaponize emptiness — and how you can too.</p>
+            <div class="post-footer">
+              <div class="author-chip">
+                <div class="avatar av-1">SR</div>
+                <div>
+                  <span class="author-name">Sophia Reeves</span>
+                  <span class="post-date">May 22, 2026</span>
+                </div>
+              </div>
+              <button class="btn-read-more" onclick="openArticle()">
+                Read Article <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- BLOG GRID -->
+    <section class="blog-section">
+      <div class="container">
+        <div class="section-label"><span>Latest Posts</span></div>
+
+        <div class="blog-grid">
+
+          <!-- Card 1 -->
+          <article class="blog-card" tabindex="0">
+            <div class="card-image">
+              <img src="https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=600&q=80&auto=format&fit=crop" alt="Artificial intelligence concept" class="post-img" />
+              <span class="category-tag tag-tech card-tag">Technology</span>
+            </div>
+            <div class="card-body">
+              <div class="post-meta">
+                <span class="read-time"><i class="fa-regular fa-clock"></i> 6 min read</span>
+              </div>
+              <h3 class="card-title">AI at the Crossroads: What the Next Five Years Actually Look Like</h3>
+              <p class="card-excerpt">The hype has settled. Now comes the reckoning. We spoke with researchers across three continents to map the realistic arc of artificial intelligence — shorn of sensationalism.</p>
+              <div class="post-footer">
+                <div class="author-chip">
+                  <div class="avatar av-2">MK</div>
+                  <div>
+                    <span class="author-name">Marcus Kim</span>
+                    <span class="post-date">May 17, 2026</span>
+                  </div>
+                </div>
+                <a href="#" class="btn-read-more btn-sm">
+                  Read <i class="fa-solid fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="blog-card" tabindex="0">
+            <div class="card-image">
+              <img src="https://images.unsplash.com/photo-1500835556837-99ac94a94552?w=600&q=80&auto=format&fit=crop" alt="Slow travel scenic road" class="post-img" />
+              <span class="category-tag tag-culture card-tag">Culture</span>
+            </div>
+            <div class="card-body">
+              <div class="post-meta">
+                <span class="read-time"><i class="fa-regular fa-clock"></i> 5 min read</span>
+              </div>
+              <h3 class="card-title">Slow Travel in a Fast World: Rediscovering the Art of Going Nowhere Fast</h3>
+              <p class="card-excerpt">A growing movement is pushing back against the Instagram itinerary and the 48-hour city sprint. We explore what it means to truly inhabit a place — and why it changes everything.</p>
+              <div class="post-footer">
+                <div class="author-chip">
+                  <div class="avatar av-3">AL</div>
+                  <div>
+                    <span class="author-name">Amara Levi</span>
+                    <span class="post-date">May 11, 2026</span>
+                  </div>
+                </div>
+                <a href="#" class="btn-read-more btn-sm">
+                  Read <i class="fa-solid fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="blog-card" tabindex="0">
+            <div class="card-image">
+              <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=600&q=80&auto=format&fit=crop" alt="Writer at desk with notebook" class="post-img" />
+              <span class="category-tag tag-craft card-tag">Craft</span>
+            </div>
+            <div class="card-body">
+              <div class="post-meta">
+                <span class="read-time"><i class="fa-regular fa-clock"></i> 7 min read</span>
+              </div>
+              <h3 class="card-title">Writing Into the Void: How to Find Your Voice When No One Is Listening</h3>
+              <p class="card-excerpt">Every great writer started by talking to nobody. In this deeply personal essay, we unpack the paradox of creative confidence — and why an empty audience is the greatest gift you can receive.</p>
+              <div class="post-footer">
+                <div class="author-chip">
+                  <div class="avatar av-4">JT</div>
+                  <div>
+                    <span class="author-name">James Tao</span>
+                    <span class="post-date">May 5, 2026</span>
+                  </div>
+                </div>
+                <a href="#" class="btn-read-more btn-sm">
+                  Read <i class="fa-solid fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="load-more-wrap">
+          <a href="#" class="btn-load-more">View all articles <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter-section">
+      <div class="container">
+        <div class="newsletter-card">
+          <div class="nl-deco-1"></div>
+          <div class="nl-deco-2"></div>
+          <p class="nl-eyebrow">Stay in the loop</p>
+          <h2 class="nl-title">Get the best essays<br /><em>delivered to you.</em></h2>
+          <p class="nl-sub">No spam, no noise. Just one thoughtful piece every week.</p>
+          <div class="nl-form">
+            <input type="email" placeholder="your@email.com" class="nl-input" />
+            <button class="nl-btn">Subscribe</button>
+          </div>
+          <p class="nl-privacy"><i class="fa-solid fa-lock"></i> We respect your privacy. Unsubscribe anytime.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ARTICLE MODAL -->
+  <div class="article-overlay" id="articleOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="article-modal">
+      <div class="reading-progress-bar"><div class="reading-progress-fill" id="readingProgress"></div></div>
+
+      <!-- Modal Header -->
+      <div class="modal-header">
+        <div class="modal-header-inner">
+          <div class="post-meta">
+            <span class="category-tag tag-design">Design</span>
+            <span class="meta-dot">·</span>
+            <span class="read-time"><i class="fa-regular fa-clock"></i> 8 min read</span>
+          </div>
+          <button class="modal-close" onclick="closeArticle()" aria-label="Close article">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+        <h1 class="modal-title" id="modalTitle">The Quiet Revolution of White Space: Why Less Has Never Meant More</h1>
+        <div class="modal-byline">
+          <div class="author-chip">
+            <div class="avatar av-1">SR</div>
+            <div>
+              <span class="author-name">Sophia Reeves</span>
+              <span class="post-date">May 22, 2026</span>
+            </div>
+          </div>
+          <div class="modal-share">
+            <span class="share-label">Share</span>
+            <a href="#" aria-label="Share on Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="Share on LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Copy link"><i class="fa-solid fa-link"></i></a>
+          </div>
+        </div>
+        <div class="modal-hero-img">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200&q=80&auto=format&fit=crop" alt="Minimalist white workspace" class="modal-hero-photo" />
+        </div>
+      </div>
+
+      <!-- Article Body -->
+      <div class="article-body">
+
+        <p class="article-lead">There is a peculiar courage in restraint. In an era defined by abundance — of pixels, of content, of noise — the decision to leave something empty is not a passive act. It is, in fact, the boldest design move you can make.</p>
+
+        <p>White space, also called negative space, is the area between and around elements in a composition. It is not blank. It is not wasted. It is the breath that makes everything else legible, the silence that makes music possible. And yet, for decades, it has been the most misunderstood tool in a designer's kit.</p>
+
+        <h2>The Fear of Empty</h2>
+
+        <p>Most clients, when they first see generous white space in a design, feel a primal anxiety. <em>"We're paying for that space,"</em> they say. <em>"Can't we put something there?"</em> This instinct is deeply human. We are conditioned to equate fullness with value — a packed plate suggests generosity; a sparse one, scarcity.</p>
+
+        <p>But that logic collapses the moment you look at the brands that have built the most enduring visual identities in the world. Apple. Rolex. The Museum of Modern Art. Each of them understands something most brands never learn: the eye needs somewhere to rest. And when you give it that rest, what remains becomes <strong>unforgettable</strong>.</p>
+
+        <figure class="article-figure">
+          <img src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?w=900&q=80&auto=format&fit=crop" alt="Minimalist Apple-style desk setup with clean white space" />
+          <figcaption>A minimalist workspace: every object earns its place through deliberate negative space.</figcaption>
+        </figure>
+
+        <blockquote class="article-quote">
+          <p>"Design is not just what it looks like and feels like. Design is how it works."</p>
+          <cite>— Steve Jobs</cite>
+        </blockquote>
+
+        <h2>Macro vs. Micro White Space</h2>
+
+        <p>Not all white space is created equal. Designers distinguish between two fundamental kinds, each serving a different cognitive purpose.</p>
+
+        <p><strong>Macro white space</strong> is the large, structural breathing room — the generous margins, the padding between sections, the open field of a landing page hero. It establishes hierarchy and signals that what you're looking at is important enough to stand alone. It is the space that makes luxury feel luxurious.</p>
+
+        <p><strong>Micro white space</strong> operates at the level of detail — the gap between letters, between lines of text, between a label and its input field. It is invisible when done right and catastrophic when ignored. Tight letter-spacing in a body font doesn't just look ugly; it reduces reading speed by as much as 20%, because our eyes need that micro-gap to distinguish letterforms.</p>
+
+        <div class="article-callout">
+          <div class="callout-icon"><i class="fa-solid fa-lightbulb"></i></div>
+          <div>
+            <strong>Designer's Note</strong>
+            <p>Studies in cognitive psychology show that users spend up to 38% more time engaging with layouts that use generous line height and paragraph spacing — not because there's more to read, but because it feels effortless to read.</p>
+          </div>
+        </div>
+
+        <h2>The Luxury Signal</h2>
+
+        <p>Walk into a Hermès boutique and you will notice immediately: there is very little merchandise on display. Each piece is positioned in space, spotlit, given room to exist as an object worthy of attention. The store is not sparse because Hermès lacks inventory. It is sparse because scarcity — real or constructed — elevates perceived value.</p>
+
+        <p>Digital design works the same way. A product page that crowds its hero with badges, guarantees, testimonials, and urgency timers is communicating anxiety. It whispers: <em>we don't trust you to be convinced by the product alone.</em> A page that gives the product room to breathe communicates something entirely different: <em>this speaks for itself.</em></p>
+
+        <figure class="article-figure">
+          <img src="https://images.unsplash.com/photo-1531973819741-e27a5ae2cc7b?w=900&q=80&auto=format&fit=crop" alt="Luxury minimal interior with sparse elegant display" />
+          <figcaption>Luxury retail spaces use deliberate emptiness to elevate the perceived value of each piece.</figcaption>
+        </figure>
+
+        <h2>Practical Principles to Apply Today</h2>
+
+        <p>White space is not a style. It is a discipline. Here are four principles you can apply immediately, regardless of what you're designing:</p>
+
+        <ol class="article-list">
+          <li><strong>Double your margins, then double them again.</strong> Most designers start too tight. Give yourself permission to be uncomfortable with the amount of space you're using. Then add more.</li>
+          <li><strong>Set a minimum line-height of 1.6 for body text.</strong> This single change improves readability more than almost any font choice. For long-form content, go to 1.75.</li>
+          <li><strong>Use spacing to communicate hierarchy.</strong> Elements that are close together are perceived as related; elements that are far apart are perceived as distinct. This is the Gestalt principle of proximity — and it's one of the most powerful tools in layout design.</li>
+          <li><strong>Remove one element from every design.</strong> Before you finalize anything, ask: what could be taken out without losing meaning? The answer will surprise you. It almost always makes things better.</li>
+        </ol>
+
+        <h2>The Confidence It Takes</h2>
+
+        <p>Ultimately, white space is a statement of confidence. It says: I believe in what I have created enough to let it stand on its own. I do not need to fill every corner with reassurance. I trust you, the viewer, to find meaning in what I've given you.</p>
+
+        <p>That trust — between designer and audience — is the rarest thing in visual communication. It cannot be faked. It cannot be achieved through templates or trends. It comes from a deep understanding of what you're trying to say, and the discipline to say only that.</p>
+
+        <p>In the end, white space is not about what you leave out. It is about what you let in: clarity, intention, and the quiet confidence that less — done well — has always been, and will always be, more.</p>
+
+        <!-- Tags -->
+        <div class="article-tags">
+          <span class="tag-label">Topics:</span>
+          <a href="#" class="article-tag">Design</a>
+          <a href="#" class="article-tag">Typography</a>
+          <a href="#" class="article-tag">UX</a>
+          <a href="#" class="article-tag">Visual Design</a>
+          <a href="#" class="article-tag">Branding</a>
+        </div>
+
+        <!-- Author Bio -->
+        <div class="author-bio">
+          <div class="avatar av-1 avatar-lg">SR</div>
+          <div class="bio-body">
+            <span class="bio-label">Written by</span>
+            <h4 class="bio-name">Sophia Reeves</h4>
+            <p class="bio-text">Sophia is a design strategist and writer based in London. She has spent over a decade helping global brands find clarity through restraint. Her work has appeared in Wallpaper*, Eye Magazine, and the AIGA Journal.</p>
+            <div class="bio-social">
+              <a href="#"><i class="fa-brands fa-x-twitter"></i> Follow</a>
+              <a href="#"><i class="fa-solid fa-globe"></i> Website</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Modal Footer Nav -->
+        <div class="modal-footer-nav">
+          <button class="modal-close-btn" onclick="closeArticle()">
+            <i class="fa-solid fa-arrow-left"></i> Back to Blog
+          </button>
+          <a href="#" class="btn-read-more btn-sm">
+            Next Article <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo footer-logo">
+            <span class="logo-dot"></span>Folio
+          </a>
+          <p>A curated space for design, technology, and the art of slow thinking.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="RSS"><i class="fa-solid fa-rss"></i></a>
+          </div>
+        </div>
+        <div class="footer-links-group">
+          <h4>Explore</h4>
+          <a href="#">Design</a>
+          <a href="#">Technology</a>
+          <a href="#">Culture</a>
+          <a href="#">Craft</a>
+        </div>
+        <div class="footer-links-group">
+          <h4>Company</h4>
+          <a href="#">About Us</a>
+          <a href="#">Write for Us</a>
+          <a href="#">Advertise</a>
+          <a href="#">Contact</a>
+        </div>
+        <div class="footer-links-group">
+          <h4>Legal</h4>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Folio. All rights reserved.</p>
+        <p>Made with <i class="fa-solid fa-heart"></i> and good coffee.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Dark / Light toggle
+    const toggle = document.getElementById('themeToggle');
+    const icon = document.getElementById('themeIcon');
+    const html = document.documentElement;
+    toggle.addEventListener('click', () => {
+      const isDark = html.getAttribute('data-theme') === 'dark';
+      html.setAttribute('data-theme', isDark ? 'light' : 'dark');
+      icon.className = isDark ? 'fa-solid fa-moon' : 'fa-solid fa-sun';
+    });
+
+    // Hamburger
+    const ham = document.getElementById('hamburger');
+    const menu = document.getElementById('mobileMenu');
+    ham.addEventListener('click', () => {
+      menu.classList.toggle('open');
+      ham.classList.toggle('active');
+    });
+
+    // Scroll-reveal (Intersection Observer)
+    const reveals = document.querySelectorAll('.blog-card, .featured-card, .newsletter-card');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          observer.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    reveals.forEach(el => observer.observe(el));
+
+    // Article Modal
+    const overlay = document.getElementById('articleOverlay');
+
+    function openArticle() {
+      overlay.classList.add('open');
+      document.body.style.overflow = 'hidden';
+      overlay.querySelector('.article-modal').scrollTop = 0;
+    }
+
+    function closeArticle() {
+      overlay.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    // Close on overlay backdrop click
+    overlay.addEventListener('click', (e) => {
+      if (e.target === overlay) closeArticle();
+    });
+
+    // Close on Escape key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeArticle();
+    });
+
+    // Reading progress bar
+    const modal = overlay.querySelector('.article-modal');
+    const progressBar = document.getElementById('readingProgress');
+    modal.addEventListener('scroll', () => {
+      const scrollTop = modal.scrollTop;
+      const scrollHeight = modal.scrollHeight - modal.clientHeight;
+      const progress = scrollHeight > 0 ? (scrollTop / scrollHeight) * 100 : 0;
+      progressBar.style.width = progress + '%';
+    });
+  </script>
+</body>
+</html>
